@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>💰 VIP MONEY | Quảng Cáo Kiếm Tiền Siêu Đẳng</title>
+  <!-- Fonts & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0b0c0e;
+      color: #fff;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* HIỆU ỨNG VIP BACKGROUND */
+    .vip-bg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      background: radial-gradient(circle at 20% 30%, #1a1f2c, #040506 90%);
+    }
+
+    .vip-glow {
+      position: fixed;
+      width: 80vw;
+      height: 80vw;
+      max-width: 1200px;
+      max-height: 1200px;
+      background: radial-gradient(circle, rgba(255,215,0,0.12) 0%, rgba(218,165,32,0.02) 50%, transparent 70%);
+      border-radius: 50%;
+      top: -20vh;
+      right: -20vw;
+      z-index: -1;
+      filter: blur(70px);
+      animation: floatGlow 18s infinite alternate ease-in-out;
+    }
+
+    .vip-glow-2 {
+      position: fixed;
+      width: 70vw;
+      height: 70vw;
+      max-width: 1000px;
+      max-height: 1000px;
+      background: radial-gradient(circle, rgba(138, 43, 226, 0.1) 0%, rgba(75, 0, 130, 0.02) 60%, transparent 80%);
+      border-radius: 50%;
+      bottom: -10vh;
+      left: -20vw;
+      z-index: -1;
+      filter: blur(80px);
+      animation: floatGlow2 20s infinite alternate;
+    }
+
+    @keyframes floatGlow {
+      0% { transform: translate(0, 0) scale(1); opacity: 0.5; }
+      100% { transform: translate(-5%, 5%) scale(1.2); opacity: 0.8; }
+    }
+    @keyframes floatGlow2 {
+      0% { transform: translate(0, 0) scale(1); opacity: 0.4; }
+      100% { transform: translate(8%, -8%) scale(1.3); opacity: 0.7; }
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 30px;
+      position: relative;
+      z-index: 5;
+    }
+
+    /* HEADER VIP */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 0;
+      border-bottom: 1px solid rgba(255, 215, 0, 0.15);
+      backdrop-filter: blur(12px);
+      background: rgba(10, 12, 18, 0.4);
+      margin-bottom: 20px;
+    }
+
+    .logo {
+      font-size: 2.2rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(135deg, #FFD700 0%, #FFB347 50%, #FFD700 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 25px rgba(255, 215, 0, 0.5);
+    }
+
+    .logo i {
+      color: #FFD700;
+      margin-right: 8px;
+      font-size: 2rem;
+      background: none;
+      -webkit-background-clip: unset;
+      background-clip: unset;
+      color: #FFD700;
+      text-shadow: 0 0 20px gold;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 40px;
+      font-weight: 600;
+    }
+
+    .nav-links a {
+      color: #f0f0f0;
+      text-decoration: none;
+      font-size: 1.1rem;
+      transition: 0.2s;
+      letter-spacing: 0.3px;
+    }
+
+    .nav-links a:hover {
+      color: #FFD700;
+      text-shadow: 0 0 8px rgba(255,215,0,0.5);
+    }
+
+    .btn-outline-gold {
+      border: 1.5px solid #FFD700;
+      background: transparent;
+      color: #FFD700;
+      padding: 12px 28px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s;
+      backdrop-filter: blur(5px);
+    }
+
+    .btn-outline-gold:hover {
+      background: #FFD700;
+      color: #0b0c0e;
+      box-shadow: 0 0 25px #FFD70066;
+    }
+
+    /* BUTTON CHUNG */
+    .btn-vip {
+      background: linear-gradient(145deg, #FFD700, #e6b800);
+      border: none;
+      color: #0a0a0a;
+      font-weight: 800;
+      padding: 18px 48px;
+      border-radius: 60px;
+      font-size: 1.3rem;
+      cursor: pointer;
+      box-shadow: 0 15px 30px -8px rgba(255,215,0,0.3);
+      transition: all 0.3s;
+      border: 1px solid rgba(255,255,240,0.6);
+      letter-spacing: 0.5px;
+    }
+
+    .btn-vip i {
+      margin-right: 10px;
+    }
+
+    .btn-vip:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 35px #FFD700, 0 10px 20px -5px black;
+      background: #FFD700;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding: 50px 0 80px;
+    }
+
+    .hero-content {
+      flex: 1 1 500px;
+    }
+
+    .hero-badge {
+      background: rgba(255,215,0,0.12);
+      backdrop-filter: blur(8px);
+      display: inline-block;
+      padding: 8px 22px;
+      border-radius: 50px;
+      border: 1px solid rgba(255,215,0,0.3);
+      font-weight: 600;
+      color: #FFD700;
+      margin-bottom: 25px;
+      font-size: 1rem;
+    }
+
+    .hero-content h1 {
+      font-size: 4.2rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .gold-gradient {
+      background: linear-gradient(to right, #FFD700, #FFC857, #FFB347, #FFD700);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-desc {
+      font-size: 1.25rem;
+      color: #ccc;
+      margin-bottom: 40px;
+      max-width: 550px;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .stat-item h3 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: #FFD700;
+    }
+
+    .hero-visual {
+      flex: 1 1 400px;
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+
+    .vip-card-preview {
+      background: rgba(20, 25, 35, 0.7);
+      backdrop-filter: blur(15px);
+      padding: 35px 30px;
+      border-radius: 40px;
+      border: 1px solid rgba(255,215,0,0.4);
+      box-shadow: 0 35px 60px -10px #00000080, 0 0 0 1px rgba(255,215,0,0.1) inset;
+      max-width: 400px;
+      transform: rotate(2deg);
+      transition: 0.3s;
+    }
+
+    .vip-card-preview:hover {
+      transform: rotate(0deg) scale(1.02);
+      border-color: #FFD700;
+    }
+
+    .preview-icon {
+      font-size: 3.5rem;
+      color: #FFD700;
+      margin-bottom: 20px;
+    }
+
+    .preview-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+    }
+
+    .preview-profit {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: #FFD700;
+    }
+
+    /* SECTION TITLE */
+    .section-title {
+      font-size: 2.8rem;
+      font-weight: 700;
+      margin-bottom: 25px;
+      text-align: center;
+    }
+
+    .section-sub {
+      text-align: center;
+      color: #aaa;
+      max-width: 700px;
+      margin: 0 auto 60px;
+      font-size: 1.2rem;
+    }
+
+    /* FEATURES */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+      margin: 70px 0;
+    }
+
+    .feature-card {
+      background: rgba(18, 22, 30, 0.6);
+      backdrop-filter: blur(12px);
+      padding: 40px 25px;
+      border-radius: 35px;
+      border: 1px solid rgba(255,215,0,0.15);
+      transition: all 0.3s;
+      text-align: center;
+    }
+
+    .feature-card:hover {
+      border-color: #FFD700;
+      transform: translateY(-10px);
+      box-shadow: 0 25px 35px -10px #000, 0 0 20px rgba(255,215,0,0.1);
+    }
+
+    .feature-icon {
+      font-size: 3rem;
+      color: #FFD700;
+      margin-bottom: 25px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    /* PRICING VIP */
+    .pricing-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin: 50px 0 80px;
+    }
+
+    .pricing-card {
+      background: rgba(12, 16, 24, 0.7);
+      backdrop-filter: blur(15px);
+      padding: 45px 30px;
+      border-radius: 45px;
+      flex: 1 1 300px;
+      max-width: 370px;
+      border: 1px solid #2a2f3a;
+      transition: 0.3s;
+      position: relative;
+    }
+
+    .pricing-card.vip-pro {
+      border: 1.5px solid #FFD700;
+      box-shadow: 0 0 40px rgba(255,215,0,0.2);
+      transform: scale(1.02);
+    }
+
+    .pricing-badge {
+      position: absolute;
+      top: -15px;
+      right: 30px;
+      background: #FFD700;
+      color: #0a0a0a;
+      font-weight: 800;
+      padding: 8px 20px;
+      border-radius: 60px;
+      font-size: 0.9rem;
+    }
+
+    .price {
+      font-size: 3.5rem;
+      font-weight: 800;
+      color: #FFD700;
+      margin: 25px 0 15px;
+    }
+
+    .price small {
+      font-size: 1.2rem;
+      color: #aaa;
+    }
+
+    .pricing-features {
+      list-style: none;
+      margin: 30px 0;
+    }
+
+    .pricing-features li {
+      padding: 10px 0;
+      border-bottom: 1px solid #2a2f3a;
+      font-weight: 500;
+    }
+
+    .pricing-features i {
+      color: #FFD700;
+      margin-right: 12px;
+    }
+
+    /* TESTIMONIALS */
+    .testimonials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+      margin: 60px 0;
+    }
+
+    .testi-card {
+      background: rgba(20, 26, 36, 0.7);
+      backdrop-filter: blur(10px);
+      padding: 35px;
+      border-radius: 40px;
+      flex: 1 1 280px;
+      border: 1px solid rgba(255,215,0,0.2);
+    }
+
+    .testi-text {
+      font-size: 1.2rem;
+      font-style: italic;
+      margin-bottom: 25px;
+    }
+
+    .testi-user {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .testi-user i {
+      font-size: 3rem;
+      color: #FFD700;
+    }
+
+    /* CTA SECTION */
+    .cta-section {
+      background: linear-gradient(145deg, rgba(255,215,0,0.08), rgba(0,0,0,0.5));
+      border-radius: 70px;
+      padding: 80px 60px;
+      text-align: center;
+      margin: 80px 0;
+      border: 1px solid rgba(255,215,0,0.3);
+      backdrop-filter: blur(12px);
+    }
+
+    .cta-section h2 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 40px 0;
+      border-top: 1px solid rgba(255,215,0,0.2);
+      margin-top: 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .social i {
+      font-size: 1.8rem;
+      margin-left: 20px;
+      color: #ddd;
+      transition: 0.2s;
+    }
+
+    .social i:hover {
+      color: #FFD700;
+      transform: scale(1.2);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .hero-content h1 {
+        font-size: 3.2rem;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .hero-stats {
+        flex-direction: column;
+        gap: 15px;
+      }
+      .section-title {
+        font-size: 2.2rem;
+      }
+      .btn-vip {
+        padding: 15px 30px;
+        font-size: 1.1rem;
+      }
+      .cta-section {
+        padding: 50px 25px;
+      }
+    }
+
+    /* animation nhẹ */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeInUp 0.8s forwards;
+    }
+
+    @keyframes fadeInUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .delay-1 { animation-delay: 0.1s; }
+    .delay-2 { animation-delay: 0.3s; }
+    .delay-3 { animation-delay: 0.5s; }
+
+    .gold-text {
+      color: #FFD700;
+    }
+  </style>
+</head>
+<body>
+  <div class="vip-bg"></div>
+  <div class="vip-glow"></div>
+  <div class="vip-glow-2"></div>
+
+  <div class="container">
+    <!-- HEADER VIP -->
+    <nav class="navbar fade-up">
+      <div class="logo">
+        <i class="fas fa-crown"></i> VIP<span style="font-weight:300;">MONEY</span>
+      </div>
+      <div class="nav-links">
+        <a href="#">Trang chủ</a>
+        <a href="#">Gói VIP</a>
+        <a href="#">Quảng cáo</a>
+        <a href="#">Liên hệ</a>
+      </div>
+      <button class="btn-outline-gold"><i class="fas fa-gem"></i> Kích hoạt VIP</button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+      <div class="hero-content fade-up">
+        <span class="hero-badge"><i class="fas fa-bolt"></i> KIẾM TIỀN SIÊU TỐC · 2026</span>
+        <h1>
+          <span class="gold-gradient">Quảng Cáo</span><br>
+          Đỉnh Cao <span class="gold-gradient">Kiếm Tiền</span>
+        </h1>
+        <p class="hero-desc">
+          Nền tảng quảng cáo siêu VIP dành cho nhà đầu tư thông minh. 
+          Tối ưu lợi nhuận, hoa hồng khủng, rút tiền tức thì.
+        </p>
+        <button class="btn-vip"><i class="fas fa-rocket"></i> BẮT ĐẦU KIẾM TIỀN</button>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>2.5M+</h3>
+            <p>Người dùng VIP</p>
+          </div>
+          <div class="stat-item">
+            <h3>+187%</h3>
+            <p>Lợi nhuận trung bình</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual fade-up delay-1">
+        <div class="vip-card-preview">
+          <div class="preview-icon"><i class="fas fa-chart-line"></i></div>
+          <div class="preview-title">Gói Quảng Cáo PRO</div>
+          <div class="preview-profit">+32.500$ <span style="font-size:1rem; color:#ccc;">/tháng</span></div>
+          <p style="margin:20px 0 10px;"><i class="fas fa-check-circle gold-text"></i> Tối ưu AI</p>
+          <p><i class="fas fa-check-circle gold-text"></i> Hoa hồng vĩnh viễn</p>
+          <div style="margin-top:30px;"><i class="fas fa-star gold-text"></i><i class="fas fa-star gold-text"></i><i class="fas fa-star gold-text"></i><i class="fas fa-star gold-text"></i><i class="fas fa-star gold-text"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FEATURES SIÊU VIP -->
+    <div class="fade-up delay-2">
+      <h2 class="section-title">Vì sao chọn <span class="gold-gradient">VIP MONEY</span>?</h2>
+      <p class="section-sub">Hệ sinh thái quảng cáo độc quyền, sinh lời tự động.</p>
+    </div>
+    
+    <div class="features-grid">
+      <div class="feature-card fade-up delay-1">
+        <div class="feature-icon"><i class="fas fa-ad"></i></div>
+        <h3>Quảng cáo thông minh</h3>
+        <p>AI nhắm mục tiêu khách hàng tiềm năng, tối ưu chi phí quảng cáo đến 70%.</p>
+      </div>
+      <div class="feature-card fade-up delay-2">
+        <div class="feature-icon"><i class="fas fa-hand-holding-usd"></i></div>
+        <h3>Hoa hồng VIP</h3>
+        <p>Nhận đến 45% hoa hồng từ mỗi giao dịch, cộng thêm thưởng nóng hàng tuần.</p>
+      </div>
+      <div class="feature-card fade-up delay-3">
+        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+        <h3>Bảo mật tuyệt đối</h3>
+        <p>Công nghệ mã hóa quân sự, rút tiền an toàn qua 50+ ngân hàng.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <div class="feature-icon"><i class="fas fa-globe"></i></div>
+        <h3>Toàn cầu hóa</h3>
+        <p>Chạy chiến dịch quảng cáo tại 180+ quốc gia, thanh toán đa tiền tệ.</p>
+      </div>
+    </div>
+
+    <!-- GÓI VIP BẢNG GIÁ -->
+    <div class="fade-up">
+      <h2 class="section-title">Chọn gói <span class="gold-gradient">Siêu VIP</span> của bạn</h2>
+      <p class="section-sub">Nâng cấp ngay – nhận ưu đãi độc quyền và hoa hồng vĩnh viễn.</p>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="pricing-card fade-up delay-1">
+        <h3 style="font-size:2rem;">STARTER</h3>
+        <div class="price">$99<small>/tháng</small></div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> 10 chiến dịch</li>
+          <li><i class="fas fa-check"></i> Hoa hồng 20%</li>
+          <li><i class="fas fa-check"></i> Hỗ trợ email</li>
+          <li><i class="fas fa-check"></i> Báo cáo cơ bản</li>
+        </ul>
+        <button class="btn-outline-gold" style="width:100%;">Chọn gói</button>
+      </div>
+      <div class="pricing-card vip-pro fade-up delay-2">
+        <div class="pricing-badge"><i class="fas fa-crown"></i> PHỔ BIẾN NHẤT</div>
+        <h3 style="font-size:2rem;">VIP PRO</h3>
+        <div class="price">$299<small>/tháng</small></div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> <strong>Không giới hạn</strong> chiến dịch</li>
+          <li><i class="fas fa-check"></i> Hoa hồng 45% + thưởng</li>
+          <li><i class="fas fa-check"></i> Hỗ trợ 24/7 VIP</li>
+          <li><i class="fas fa-check"></i> Phân tích AI nâng cao</li>
+          <li><i class="fas fa-check"></i> Rút tiền ưu tiên</li>
+        </ul>
+        <button class="btn-vip" style="width:100%;"><i class="fas fa-gem"></i> KÍCH HOẠT PRO</button>
+      </div>
+      <div class="pricing-card fade-up delay-3">
+        <h3 style="font-size:2rem;">ENTERPRISE</h3>
+        <div class="price">$799<small>/tháng</small></div>
+        <ul class="pricing-features">
+          <li><i class="fas fa-check"></i> Tất cả tính năng PRO</li>
+          <li><i class="fas fa-check"></i> Quản lý API riêng</li>
+          <li><i class="fas fa-check"></i> Hoa hồng 55%</li>
+          <li><i class="fas fa-check"></i> Tư vấn chiến lược 1:1</li>
+        </ul>
+        <button class="btn-outline-gold" style="width:100%;">Liên hệ</button>
+      </div>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <div class="fade-up">
+      <h2 class="section-title">Người dùng <span class="gold-gradient">nói gì</span></h2>
+    </div>
+    <div class="testimonials">
+      <div class="testi-card fade-up delay-1">
+        <div class="testi-text">“Từ khi dùng VIP MONEY, thu nhập thụ động tăng 300%. Quảng cáo chạy cực mượt, rút tiền nhanh.”</div>
+        <div class="testi-user">
+          <i class="fas fa-user-circle"></i>
+          <div><strong>Minh Tuấn</strong><br>⭐ 4.9 · Affiliate Marketer</div>
+        </div>
+      </div>
+      <div class="testi-card fade-up delay-2">
+        <div class="testi-text">“Giao diện siêu vip, báo cáo chi tiết. Mình đã kiếm được hơn 20k$ sau 2 tháng với gói PRO.”</div>
+        <div class="testi-user">
+          <i class="fas fa-user-circle"></i>
+          <div><strong>Thanh Hằng</strong><br>⭐ 5.0 · Nhà đầu tư</div>
+        </div>
+      </div>
+      <div class="testi-card fade-up delay-3">
+        <div class="testi-text">“Chưa bao giờ thấy nền tảng quảng cáo nào uy tín và lợi nhuận cao như này. Đáng từng xu.”</div>
+        <div class="testi-user">
+          <i class="fas fa-user-circle"></i>
+          <div><strong>Quốc Bảo</strong><br>⭐ 4.8 · Doanh nhân</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA CUỐI -->
+    <div class="cta-section fade-up">
+      <h2>Sẵn sàng <span class="gold-gradient">bùng nổ thu nhập</span>?</h2>
+      <p style="font-size:1.3rem; margin-bottom: 35px;">Đăng ký hôm nay nhận ngay ưu đãi 30% phí quảng cáo tháng đầu.</p>
+      <button class="btn-vip" style="font-size:1.5rem; padding:20px 60px;"><i class="fas fa-fire"></i> THAM GIA VIP NGAY</button>
+      <p style="margin-top:25px; opacity:0.8;"><i class="fas fa-lock"></i> Bảo mật tuyệt đối · Hủy bất kỳ lúc nào</p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="logo" style="font-size:1.8rem;">VIP<span style="font-weight:300;">MONEY</span> <i class="fas fa-crown" style="margin-left:5px;"></i></div>
+      <div style="color:#aaa;">© 2026 VIPMONEY. Kiếm tiền thông minh cùng quảng cáo siêu vip.</div>
+      <div class="social">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-telegram"></i>
+        <i class="fab fa-youtube"></i>
+      </div>
+    </footer>
+  </div>
+
+  <!-- tiny script để thêm hiệu ứng active cho đẹp -->
+  <script>
+    (function() {
+      // thêm animation khi scroll (nhẹ nhàng)
+      const fadeElements = document.querySelectorAll('.fade-up');
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.style.animationPlayState = 'running';
+          }
+        });
+      }, { threshold: 0.15 });
+      fadeElements.forEach(el => observer.observe(el));
+      // set animation play state mặc định running (nhưng vẫn giữ)
+      document.querySelectorAll('.fade-up').forEach(el => el.style.animationPlayState = 'running');
+    })();
+  </script>
+</body>
+</html>
